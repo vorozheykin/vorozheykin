@@ -1,16 +1,35 @@
-## Hi there 👋
 
-<!--
-**vorozheykin/vorozheykin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">Sergei Vorozheikin</h1>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+I am a master's student in Contemporary Combinatorics at the Moscow Institute of Physics and Technology (MIPT).
+
+I am interested in the interplay between mathematics, computer science, and data science — from abstract mathematical structures to algorithms and real-world applications.
+
+I am currently building a strong foundation in discrete mathematics, probability, programming, and data analysis.
+
+## Education
+
+**Moscow Institute of Physics and Technology (MIPT)**
+
+M.Sc. in Contemporary Combinatorics  
+2026–2028 (expected) · English-taught program
+
+## Interests & Exploration
+
+**Mathematics**
+- Combinatorics on Words
+- Graph Theory
+- Probability Theory
+
+**Computer Science**
+- Algorithms and Data Structures
+- Python Development
+
+**Data & Applications**
+- Data Science
+- Machine Learning
+- Product Analytics
