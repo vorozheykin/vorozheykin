@@ -1,5 +1,15 @@
 
-<h1 align="center">Sergei Vorozheikin</h1>
+<p align=“center”>
+  <picture>
+    <source
+      media=“(prefers-color-scheme: dark)”
+      srcset=“./assets/banner-dark.svg”>
+    <source
+      media=“(prefers-color-scheme: light)”
+      srcset=“./assets/banner.svg”>
+    <img src="./assets/banner.svg" alt="Sergei Vorozheikin" width="100%">
+  </picture>
+</p>
 
 ---
 
