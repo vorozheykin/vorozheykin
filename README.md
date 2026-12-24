@@ -24,9 +24,7 @@ Master's program in Contemporary Combinatorics
 | Mathematics | Computer Science | Data Science & Analytics |
 | :--- | :--- | :--- |
 | Combinatorics on Words | Algorithms & Data Structures | Data Analysis |
-| Graph Theory | Python Programming | Applied Statistics |
-| Probability Theory | Software Development | Machine Learning |
-| Discrete Mathematics | | Product Analytics |
+| Graph Theory | Python Programming | Machine Learning |
 
 <p align="center">
   <img src="./assets/thue-morse.svg" alt="Thue–Morse sequence: 64 symbols" width="100%">
