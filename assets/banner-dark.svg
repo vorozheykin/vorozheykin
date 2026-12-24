@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="270" viewBox="0 0 900 270" role="img" aria-labelledby="title desc">
+<title id="title">Sergei Vorozheikin</title>
+<desc id="desc">Sergei is a prefix, oro is a palindromic factor, and kin is a suffix.</desc>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, Liberation Mono, monospace" text-anchor="middle" fill="#e6edf3">
+<text x="110" y="126" font-size="53" font-weight="600" fill="#83b5ed">S</text>
+<text x="150" y="126" font-size="53" font-weight="600" fill="#83b5ed">e</text>
+<text x="190" y="126" font-size="53" font-weight="600" fill="#83b5ed">r</text>
+<text x="230" y="126" font-size="53" font-weight="600" fill="#83b5ed">g</text>
+<text x="270" y="126" font-size="53" font-weight="600" fill="#83b5ed">e</text>
+<text x="310" y="126" font-size="53" font-weight="600" fill="#83b5ed">i</text>
+<text x="390" y="126" font-size="53" font-weight="600" fill="#e6edf3">V</text>
+<text x="430" y="126" font-size="53" font-weight="600" fill="#78c5a5">o</text>
+<text x="470" y="126" font-size="53" font-weight="600" fill="#78c5a5">r</text>
+<text x="510" y="126" font-size="53" font-weight="600" fill="#78c5a5">o</text>
+<text x="550" y="126" font-size="53" font-weight="600" fill="#e6edf3">z</text>
+<text x="590" y="126" font-size="53" font-weight="600" fill="#e6edf3">h</text>
+<text x="630" y="126" font-size="53" font-weight="600" fill="#e6edf3">e</text>
+<text x="670" y="126" font-size="53" font-weight="600" fill="#e6edf3">i</text>
+<text x="710" y="126" font-size="53" font-weight="600" fill="#e3b16d">k</text>
+<text x="750" y="126" font-size="53" font-weight="600" fill="#e3b16d">i</text>
+<text x="790" y="126" font-size="53" font-weight="600" fill="#e3b16d">n</text>
+<path d="M 92 77 V 65 H 328 V 77" fill="none" stroke="#83b5ed" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="210" y="53" font-size="18" fill="#83b5ed">prefix</text>
+<path d="M 412 145 V 157 H 528 V 145" fill="none" stroke="#78c5a5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="470" y="182" font-size="18" fill="#78c5a5">palindromic factor</text>
+<path d="M 692 145 V 157 H 808 V 145" fill="none" stroke="#e3b16d" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="750" y="182" font-size="18" fill="#e3b16d">suffix</text>
+<text x="450" y="235" font-size="19" fill="#e6edf3" opacity=".75">MIPT · Contemporary Combinatorics</text></g></svg>
